@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# IMPORTANT: Replace YOUR-DOMAIN with your production domain (no trailing slash)
+Sitemap: https://rasensanierung.ch/sitemap.xml
